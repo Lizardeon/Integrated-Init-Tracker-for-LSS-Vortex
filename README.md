@@ -1,6 +1,6 @@
 # Integrated Init Tracker for LSS Vortex
 
-**Совместимость:** Tampermonkey / Violentmonkey / Violentmonkey / GreaseMonkey
+**Совместимость:** [Tampermonkey](https://www.tampermonkey.net/) / Violentmonkey / Violentmonkey / GreaseMonkey
 
 **Платформа:** [LSS Vortex](https://vortex.longstoryshort.app/)
 
