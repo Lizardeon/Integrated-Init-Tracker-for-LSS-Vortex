@@ -106,7 +106,7 @@
 
 ---
 
-# Старые скриншоты
+## Старые скриншоты
 
 ![](https://github.com/Lizardeon/Integrated-Init-Tracker-for-LSS-Vortex/blob/main/screenshot_2.21.png)
 v2.21
