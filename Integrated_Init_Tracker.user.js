@@ -3,7 +3,7 @@
 // @namespace    http://tampermonkey.net/
 // @version      2.23.0
 // @description  Трекер инициативы, времени и состояний для LSS Vortex
-// @author       Lizardeon & Gemini
+// @author       Lizardeon & DSHarness
 // @match        https://vortex.longstoryshort.app/room/*
 // @downloadURL  https://github.com/Lizardeon/Integrated-Init-Tracker-for-LSS-Vortex/raw/refs/heads/main/Integrated_Init_Tracker.user.js
 // @updateURL    https://github.com/Lizardeon/Integrated-Init-Tracker-for-LSS-Vortex/raw/refs/heads/main/Integrated_Init_Tracker.user.js
