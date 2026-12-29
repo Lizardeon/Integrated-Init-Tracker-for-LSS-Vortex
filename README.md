@@ -11,6 +11,7 @@
 **Integrated Init Tracker** — это пользовательский скрипт (UserScript), встраивающий полноценный боевой трекер инициативы прямо в интерфейс виртуального стола LSS Vortex. Инструмент спроектирован для мастеров (DM), позволяя полностью контролировать ход боя, здоровье монстров, статусы, тайминг ходов и логирование событий без необходимости переключения на внешние сервисы.
 
 ![](https://github.com/Lizardeon/Integrated-Init-Tracker-for-LSS-Vortex/blob/main/screenshot_2.21.png)
+![](https://github.com/Lizardeon/Integrated-Init-Tracker-for-LSS-Vortex/blob/main/screenshot_2.23.png)
 
 ---
 
